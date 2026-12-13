@@ -77,9 +77,11 @@ async function news() {
 let old = { rankings: { mpo: [], fpo: [] }, videos: [], news: [] };
 try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* first run */ }
 
-const data = { updated: new Date().toISOString() };
+// `fresh` records when each source last answered, so a source that has stopped responding is visible.
+const now = new Date().toISOString();
+const data = { updated: now, fresh: { ...(old.fresh || {}) } };
 for (const [key, fn] of Object.entries({ rankings, videos, news })) {
-  try { data[key] = await fn(); console.log('ok  ', key); }
+  try { data[key] = await fn(); data.fresh[key] = now; console.log('ok  ', key); }
   catch (err) { data[key] = old[key]; console.warn('kept', key, '-', err.message); }
 }
 await mkdir(path.dirname(OUT), { recursive: true });

@@ -333,7 +333,7 @@ async function discGolfView(alive) {
       <section class="card"><div class="lbl">News</div>${d.news.slice(0, 6).map(a => `<details class="story">
         <summary>${esc(a.title)}<time>${ago(new Date(a.date))}</time></summary>
         ${a.summary ? `<p>${esc(a.summary)}</p>` : ''}<a class="more" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">Full story on Ultiworld ↗</a></details>`).join('')}</section>
-      <p class="foot">Rankings from PDGA, videos from JomezPro and Disc Golf Pro Tour. Updated ${ago(new Date(d.updated))}.</p>`;
+      <p class="foot">Rankings from PDGA, videos from JomezPro and Disc Golf Pro Tour. Checked ${ago(new Date(Math.min(...['rankings', 'videos', 'news'].map(k => new Date((d.fresh && d.fresh[k]) || d.updated)))))}.</p>`;
     $('#moreRank').onclick = () => { showAll = !showAll; draw(); };
     view.querySelectorAll('.vid').forEach(f => f.onclick = () => {
       if (f.querySelector('iframe')) return;
