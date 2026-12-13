@@ -1,0 +1,1558 @@
+{
+ "updated": "2026-12-13T00:13:57.609Z",
+ "rankings": {
+  "date": "October 14, 2026",
+  "mpo": [
+   {
+    "rank": 1,
+    "name": "Gannon Buhr",
+    "pdga": "75412",
+    "points": "123.3",
+    "move": 0
+   },
+   {
+    "rank": 2,
+    "name": "Richard Wysocki",
+    "pdga": "38008",
+    "points": "82.9",
+    "move": 0
+   },
+   {
+    "rank": 3,
+    "name": "Calvin Heimburg",
+    "pdga": "45971",
+    "points": "78.1",
+    "move": 0
+   },
+   {
+    "rank": 4,
+    "name": "Niklas Anttila",
+    "pdga": "91249",
+    "points": "61.2",
+    "move": 0
+   },
+   {
+    "rank": 5,
+    "name": "Isaac Robinson",
+    "pdga": "50670",
+    "points": "57.8",
+    "move": 0
+   },
+   {
+    "rank": 6,
+    "name": "Anthony Barela",
+    "pdga": "44382",
+    "points": "50.6",
+    "move": 0
+   },
+   {
+    "rank": 7,
+    "name": "Paul McBeth",
+    "pdga": "27523",
+    "points": "45.1",
+    "move": 0
+   },
+   {
+    "rank": 8,
+    "name": "Sullivan Tipton",
+    "pdga": "78817",
+    "points": "42.7",
+    "move": 0
+   },
+   {
+    "rank": 9,
+    "name": "Silas Schultz",
+    "pdga": "79047",
+    "points": "41.6",
+    "move": 0
+   },
+   {
+    "rank": 10,
+    "name": "Adam Hammes",
+    "pdga": "57365",
+    "points": "39.6",
+    "move": -1
+   },
+   {
+    "rank": 11,
+    "name": "Cole Redalen",
+    "pdga": "79748",
+    "points": "38.9",
+    "move": 0
+   },
+   {
+    "rank": 12,
+    "name": "Evan Smith",
+    "pdga": "101574",
+    "points": "37.4",
+    "move": 0
+   },
+   {
+    "rank": 13,
+    "name": "Luke Taylor",
+    "pdga": "102119",
+    "points": "34.7",
+    "move": 0
+   },
+   {
+    "rank": 14,
+    "name": "Chris Dickerson",
+    "pdga": "62467",
+    "points": "33.6",
+    "move": 0
+   },
+   {
+    "rank": 15,
+    "name": "Aaron Gossage",
+    "pdga": "35449",
+    "points": "33.1",
+    "move": 0
+   },
+   {
+    "rank": 16,
+    "name": "Eagle McMahon",
+    "pdga": "37817",
+    "points": "32.9",
+    "move": 0
+   },
+   {
+    "rank": 17,
+    "name": "Kyle Klein",
+    "pdga": "85132",
+    "points": "32.8",
+    "move": -3
+   },
+   {
+    "rank": 18,
+    "name": "Austin Turner",
+    "pdga": "54049",
+    "points": "31.2",
+    "move": 0
+   },
+   {
+    "rank": 19,
+    "name": "Casey White",
+    "pdga": "81739",
+    "points": "31.0",
+    "move": 0
+   },
+   {
+    "rank": 20,
+    "name": "Ezra Robinson",
+    "pdga": "50671",
+    "points": "30.9",
+    "move": -2
+   },
+   {
+    "rank": 21,
+    "name": "Zachary Nash",
+    "pdga": "101197",
+    "points": "30.3",
+    "move": -2
+   },
+   {
+    "rank": 22,
+    "name": "Gavin Babcock",
+    "pdga": "80331",
+    "points": "29.5",
+    "move": 0
+   },
+   {
+    "rank": 23,
+    "name": "Raven Newsom",
+    "pdga": "88212",
+    "points": "28.2",
+    "move": 0
+   },
+   {
+    "rank": 24,
+    "name": "Jesse Nieminen",
+    "pdga": "58923",
+    "points": "28.2",
+    "move": -1
+   },
+   {
+    "rank": 25,
+    "name": "Andrew Marwede",
+    "pdga": "75590",
+    "points": "27.7",
+    "move": 0
+   },
+   {
+    "rank": 26,
+    "name": "Jake Hebenheimer",
+    "pdga": "43762",
+    "points": "26.9",
+    "move": 0
+   },
+   {
+    "rank": 27,
+    "name": "Jake Monn",
+    "pdga": "98722",
+    "points": "26.8",
+    "move": -1
+   },
+   {
+    "rank": 28,
+    "name": "Joseph Anderson",
+    "pdga": "122356",
+    "points": "26.1",
+    "move": -1
+   },
+   {
+    "rank": 29,
+    "name": "Mason Ford",
+    "pdga": "72844",
+    "points": "25.2",
+    "move": 0
+   },
+   {
+    "rank": 30,
+    "name": "Mauri Villmann",
+    "pdga": "107197",
+    "points": "24.5",
+    "move": -1
+   },
+   {
+    "rank": 31,
+    "name": "Corey Ellis",
+    "pdga": "44512",
+    "points": "24.0",
+    "move": -1
+   },
+   {
+    "rank": 32,
+    "name": "Simon Lizotte",
+    "pdga": "8332",
+    "points": "22.2",
+    "move": -1
+   },
+   {
+    "rank": 33,
+    "name": "Jaden Rye",
+    "pdga": "153363",
+    "points": "22.0",
+    "move": -1
+   },
+   {
+    "rank": 34,
+    "name": "Paul Krans",
+    "pdga": "132521",
+    "points": "21.6",
+    "move": -1
+   },
+   {
+    "rank": 35,
+    "name": "Väinö Mäkelä",
+    "pdga": "59635",
+    "points": "21.6",
+    "move": -1
+   },
+   {
+    "rank": 36,
+    "name": "Ezra Aderhold",
+    "pdga": "121715",
+    "points": "20.3",
+    "move": -1
+   },
+   {
+    "rank": 37,
+    "name": "Bradley Williams",
+    "pdga": "31644",
+    "points": "19.2",
+    "move": 0
+   },
+   {
+    "rank": 38,
+    "name": "Matthew Orum",
+    "pdga": "18330",
+    "points": "19.1",
+    "move": -1
+   },
+   {
+    "rank": 39,
+    "name": "Paul Ulibarri",
+    "pdga": "27171",
+    "points": "18.9",
+    "move": -1
+   },
+   {
+    "rank": 40,
+    "name": "Albert Tamm",
+    "pdga": "76669",
+    "points": "18.1",
+    "move": 0
+   },
+   {
+    "rank": 41,
+    "name": "Rainers Balodis",
+    "pdga": "158640",
+    "points": "17.2",
+    "move": 0
+   },
+   {
+    "rank": 42,
+    "name": "Evan Scott",
+    "pdga": "89394",
+    "points": "17.1",
+    "move": -2
+   },
+   {
+    "rank": 43,
+    "name": "Jakub Semerád",
+    "pdga": "91925",
+    "points": "16.4",
+    "move": 0
+   },
+   {
+    "rank": 44,
+    "name": "Rasmus Saukkoriipi",
+    "pdga": "136325",
+    "points": "16.0",
+    "move": 0
+   },
+   {
+    "rank": 45,
+    "name": "Zach Arlinghaus",
+    "pdga": "65266",
+    "points": "15.3",
+    "move": 0
+   },
+   {
+    "rank": 46,
+    "name": "Lauri Lehtinen",
+    "pdga": "82297",
+    "points": "15.1",
+    "move": -1
+   },
+   {
+    "rank": 47,
+    "name": "Ty Love",
+    "pdga": "89959",
+    "points": "15.0",
+    "move": 0
+   },
+   {
+    "rank": 48,
+    "name": "Parker Welck",
+    "pdga": "39491",
+    "points": "14.7",
+    "move": 0
+   },
+   {
+    "rank": 49,
+    "name": "Andrew Presnell",
+    "pdga": "63765",
+    "points": "14.6",
+    "move": -2
+   },
+   {
+    "rank": 50,
+    "name": "Nestori Tuhkanen",
+    "pdga": "110462",
+    "points": "14.6",
+    "move": 0
+   },
+   {
+    "rank": 51,
+    "name": "Daniel Davidsson",
+    "pdga": "76456",
+    "points": "13.9",
+    "move": 0
+   },
+   {
+    "rank": 52,
+    "name": "Braeden Sides",
+    "pdga": "129963",
+    "points": "13.6",
+    "move": -2
+   },
+   {
+    "rank": 53,
+    "name": "Joona Heinänen",
+    "pdga": "58926",
+    "points": "13.5",
+    "move": 0
+   },
+   {
+    "rank": 54,
+    "name": "Andrew Miranda",
+    "pdga": "118426",
+    "points": "13.2",
+    "move": -3
+   },
+   {
+    "rank": 55,
+    "name": "Teemu Lampainen",
+    "pdga": "107567",
+    "points": "13.0",
+    "move": 0
+   },
+   {
+    "rank": 56,
+    "name": "Harry Chace",
+    "pdga": "131546",
+    "points": "12.9",
+    "move": -2
+   },
+   {
+    "rank": 57,
+    "name": "Levi Stout",
+    "pdga": "118179",
+    "points": "12.2",
+    "move": 0
+   },
+   {
+    "rank": 58,
+    "name": "Chandler Kramer",
+    "pdga": "139228",
+    "points": "11.8",
+    "move": -1
+   },
+   {
+    "rank": 59,
+    "name": "Robert Burridge",
+    "pdga": "96512",
+    "points": "10.9",
+    "move": 0
+   },
+   {
+    "rank": 60,
+    "name": "Ryan Monn",
+    "pdga": "144929",
+    "points": "10.9",
+    "move": 0
+   },
+   {
+    "rank": 61,
+    "name": "Colin Bryant",
+    "pdga": "130709",
+    "points": "10.6",
+    "move": 0
+   },
+   {
+    "rank": 62,
+    "name": "Alden Harris",
+    "pdga": "98091",
+    "points": "10.4",
+    "move": 0
+   },
+   {
+    "rank": 63,
+    "name": "James Conrad",
+    "pdga": "17295",
+    "points": "10.3",
+    "move": 0
+   },
+   {
+    "rank": 64,
+    "name": "Clay Edwards",
+    "pdga": "91397",
+    "points": "10.0",
+    "move": 0
+   },
+   {
+    "rank": 65,
+    "name": "Joel Freeman",
+    "pdga": "69509",
+    "points": "9.9",
+    "move": -3
+   },
+   {
+    "rank": 66,
+    "name": "Fritiof Fagergren",
+    "pdga": "135125",
+    "points": "9.3",
+    "move": 0
+   },
+   {
+    "rank": 67,
+    "name": "Gavin Phillips",
+    "pdga": "119504",
+    "points": "9.1",
+    "move": -1
+   },
+   {
+    "rank": 68,
+    "name": "Calvin Lonnquist",
+    "pdga": "145206",
+    "points": "9.1",
+    "move": 0
+   },
+   {
+    "rank": 69,
+    "name": "Kevin Jones",
+    "pdga": "41760",
+    "points": "8.9",
+    "move": -1
+   },
+   {
+    "rank": 70,
+    "name": "Eetu Tuominen",
+    "pdga": "131056",
+    "points": "8.9",
+    "move": 0
+   },
+   {
+    "rank": 71,
+    "name": "Harper Thompson",
+    "pdga": "60259",
+    "points": "8.7",
+    "move": -2
+   },
+   {
+    "rank": 72,
+    "name": "Luke Humphries",
+    "pdga": "69424",
+    "points": "8.3",
+    "move": -1
+   },
+   {
+    "rank": 73,
+    "name": "Benjamin Callaway",
+    "pdga": "39015",
+    "points": "8.1",
+    "move": -1
+   },
+   {
+    "rank": 74,
+    "name": "Garrett Gurthie",
+    "pdga": "13864",
+    "points": "7.7",
+    "move": 0
+   },
+   {
+    "rank": 75,
+    "name": "Wyatt Mahoney",
+    "pdga": "89460",
+    "points": "7.6",
+    "move": 0
+   },
+   {
+    "rank": 76,
+    "name": "Chris Clemons",
+    "pdga": "50401",
+    "points": "7.5",
+    "move": -1
+   },
+   {
+    "rank": 77,
+    "name": "Elijah Bickel",
+    "pdga": "94844",
+    "points": "7.4",
+    "move": 0
+   },
+   {
+    "rank": 78,
+    "name": "Nathan Queen",
+    "pdga": "68286",
+    "points": "7.4",
+    "move": -2
+   },
+   {
+    "rank": 79,
+    "name": "Onni Ruusunen",
+    "pdga": "131002",
+    "points": "7.3",
+    "move": 0
+   },
+   {
+    "rank": 80,
+    "name": "Miles Sayer",
+    "pdga": "91543",
+    "points": "7.3",
+    "move": 0
+   },
+   {
+    "rank": 81,
+    "name": "Noah Meintsma",
+    "pdga": "56555",
+    "points": "7.2",
+    "move": 0
+   },
+   {
+    "rank": 82,
+    "name": "Nikko Locastro",
+    "pdga": "11534",
+    "points": "7.0",
+    "move": 0
+   },
+   {
+    "rank": 83,
+    "name": "Matt Bell",
+    "pdga": "48950",
+    "points": "6.8",
+    "move": -4
+   },
+   {
+    "rank": 84,
+    "name": "Lucas Oberholtzer Hess",
+    "pdga": "90439",
+    "points": "6.7",
+    "move": -2
+   },
+   {
+    "rank": 85,
+    "name": "Cale Leiviska",
+    "pdga": "24341",
+    "points": "5.9",
+    "move": 0
+   },
+   {
+    "rank": 86,
+    "name": "Jonathan Borzick",
+    "pdga": "119794",
+    "points": "5.6",
+    "move": -1
+   },
+   {
+    "rank": 87,
+    "name": "Austen Bates",
+    "pdga": "130724",
+    "points": "5.6",
+    "move": -3
+   },
+   {
+    "rank": 88,
+    "name": "Connor O'Reilly",
+    "pdga": "99648",
+    "points": "5.5",
+    "move": -2
+   },
+   {
+    "rank": 89,
+    "name": "Linus Carlsson",
+    "pdga": "82098",
+    "points": "5.3",
+    "move": -2
+   },
+   {
+    "rank": 90,
+    "name": "Miio Hämäläinen",
+    "pdga": "201845",
+    "points": "5.1",
+    "move": 0
+   },
+   {
+    "rank": 91,
+    "name": "Luke Samson",
+    "pdga": "59419",
+    "points": "4.9",
+    "move": -2
+   },
+   {
+    "rank": 92,
+    "name": "Evan Walker",
+    "pdga": "190731",
+    "points": "4.9",
+    "move": 0
+   },
+   {
+    "rank": 93,
+    "name": "Jesse Longenecker",
+    "pdga": "149546",
+    "points": "4.7",
+    "move": -3
+   },
+   {
+    "rank": 94,
+    "name": "Hjalte Jensen",
+    "pdga": "129061",
+    "points": "4.4",
+    "move": -2
+   },
+   {
+    "rank": 95,
+    "name": "Dallas Garber",
+    "pdga": "138089",
+    "points": "4.2",
+    "move": 0
+   },
+   {
+    "rank": 96,
+    "name": "Justus Sarvi",
+    "pdga": "165010",
+    "points": "4.2",
+    "move": 0
+   },
+   {
+    "rank": 97,
+    "name": "Elijah Rider Brandt",
+    "pdga": "143853",
+    "points": "4.2",
+    "move": 0
+   },
+   {
+    "rank": 98,
+    "name": "Gregg Barsby",
+    "pdga": "15857",
+    "points": "4.1",
+    "move": -5
+   },
+   {
+    "rank": 99,
+    "name": "Roland Kõur",
+    "pdga": "108695",
+    "points": "3.8",
+    "move": 0
+   },
+   {
+    "rank": 100,
+    "name": "Bo McLaughlin",
+    "pdga": "87143",
+    "points": "3.8",
+    "move": 0
+   }
+  ],
+  "fpo": [
+   {
+    "rank": 1,
+    "name": "Eveliina Salonen",
+    "pdga": "64927",
+    "points": "112.1",
+    "move": 0
+   },
+   {
+    "rank": 2,
+    "name": "Silva Saarinen",
+    "pdga": "107335",
+    "points": "95.4",
+    "move": 0
+   },
+   {
+    "rank": 3,
+    "name": "Ohn Scoggins",
+    "pdga": "48976",
+    "points": "85.8",
+    "move": 0
+   },
+   {
+    "rank": 4,
+    "name": "Holyn Handley",
+    "pdga": "133547",
+    "points": "79.2",
+    "move": 0
+   },
+   {
+    "rank": 5,
+    "name": "Missy Gannon",
+    "pdga": "85942",
+    "points": "68.5",
+    "move": 0
+   },
+   {
+    "rank": 6,
+    "name": "Ella Hansen",
+    "pdga": "144112",
+    "points": "46.7",
+    "move": 0
+   },
+   {
+    "rank": 7,
+    "name": "Henna Blomroos",
+    "pdga": "59227",
+    "points": "42.2",
+    "move": 0
+   },
+   {
+    "rank": 8,
+    "name": "Valerie Mandujano",
+    "pdga": "62879",
+    "points": "35.6",
+    "move": 0
+   },
+   {
+    "rank": 9,
+    "name": "Catrina Allen",
+    "pdga": "44184",
+    "points": "31.6",
+    "move": 0
+   },
+   {
+    "rank": 10,
+    "name": "Sintija Klezberga",
+    "pdga": "229526",
+    "points": "28.4",
+    "move": 0
+   },
+   {
+    "rank": 11,
+    "name": "Rebecca Don",
+    "pdga": "208576",
+    "points": "27.2",
+    "move": 0
+   },
+   {
+    "rank": 12,
+    "name": "Kat Mertsch",
+    "pdga": "99455",
+    "points": "26.8",
+    "move": 0
+   },
+   {
+    "rank": 13,
+    "name": "Cadence Burge",
+    "pdga": "79233",
+    "points": "26.6",
+    "move": 0
+   },
+   {
+    "rank": 14,
+    "name": "Kristin Lätt",
+    "pdga": "73986",
+    "points": "26.1",
+    "move": -3
+   },
+   {
+    "rank": 15,
+    "name": "Anneli Tõugjas-Männiste",
+    "pdga": "85484",
+    "points": "24.7",
+    "move": 0
+   },
+   {
+    "rank": 16,
+    "name": "Anniken Kristiansen Steen",
+    "pdga": "109996",
+    "points": "24.6",
+    "move": 0
+   },
+   {
+    "rank": 17,
+    "name": "Paige Pierce",
+    "pdga": "29190",
+    "points": "24.1",
+    "move": -1
+   },
+   {
+    "rank": 18,
+    "name": "Jessica Gurthie",
+    "pdga": "50656",
+    "points": "21.7",
+    "move": 0
+   },
+   {
+    "rank": 19,
+    "name": "Julia Fors",
+    "pdga": "224238",
+    "points": "21.3",
+    "move": 0
+   },
+   {
+    "rank": 20,
+    "name": "Hanna Huynh",
+    "pdga": "112647",
+    "points": "20.5",
+    "move": 0
+   },
+   {
+    "rank": 21,
+    "name": "Heidi Laine",
+    "pdga": "66599",
+    "points": "19.5",
+    "move": -2
+   },
+   {
+    "rank": 22,
+    "name": "Sofia Donnecke",
+    "pdga": "185534",
+    "points": "18.1",
+    "move": 0
+   },
+   {
+    "rank": 23,
+    "name": "Emily Weatherman",
+    "pdga": "111487",
+    "points": "17.9",
+    "move": -2
+   },
+   {
+    "rank": 24,
+    "name": "Iida Lehtomäki",
+    "pdga": "216558",
+    "points": "17.9",
+    "move": 0
+   },
+   {
+    "rank": 25,
+    "name": "Lisa Fajkus",
+    "pdga": "32654",
+    "points": "17.4",
+    "move": 0
+   },
+   {
+    "rank": 26,
+    "name": "Addison Woodard",
+    "pdga": "161918",
+    "points": "15.6",
+    "move": 0
+   },
+   {
+    "rank": 27,
+    "name": "Eliezra Midtlyng",
+    "pdga": "198446",
+    "points": "14.9",
+    "move": 0
+   },
+   {
+    "rank": 28,
+    "name": "Kristýna Jurčíková",
+    "pdga": "210972",
+    "points": "13.0",
+    "move": 0
+   },
+   {
+    "rank": 29,
+    "name": "Rebecca Cox",
+    "pdga": "32917",
+    "points": "12.7",
+    "move": -1
+   },
+   {
+    "rank": 30,
+    "name": "Dani K. Hart",
+    "pdga": "146137",
+    "points": "12.5",
+    "move": 0
+   },
+   {
+    "rank": 31,
+    "name": "Kona Star Montgomery",
+    "pdga": "27832",
+    "points": "12.4",
+    "move": 0
+   },
+   {
+    "rank": 32,
+    "name": "Alexis Mandujano",
+    "pdga": "62880",
+    "points": "12.2",
+    "move": -3
+   },
+   {
+    "rank": 33,
+    "name": "Ida Emilie Nesse",
+    "pdga": "181772",
+    "points": "12.1",
+    "move": -1
+   },
+   {
+    "rank": 34,
+    "name": "Jennifer Allen",
+    "pdga": "15354",
+    "points": "12.0",
+    "move": 0
+   },
+   {
+    "rank": 35,
+    "name": "Taylor Chocek",
+    "pdga": "189702",
+    "points": "11.6",
+    "move": -1
+   },
+   {
+    "rank": 36,
+    "name": "Madison Walker",
+    "pdga": "59431",
+    "points": "11.4",
+    "move": 0
+   },
+   {
+    "rank": 37,
+    "name": "Matilda Ringbom",
+    "pdga": "77385",
+    "points": "10.9",
+    "move": 0
+   },
+   {
+    "rank": 38,
+    "name": "MJ Gager",
+    "pdga": "146304",
+    "points": "10.7",
+    "move": 0
+   },
+   {
+    "rank": 39,
+    "name": "Macie Velediaz",
+    "pdga": "104187",
+    "points": "9.9",
+    "move": 0
+   },
+   {
+    "rank": 40,
+    "name": "Hailey King",
+    "pdga": "81351",
+    "points": "9.5",
+    "move": -2
+   },
+   {
+    "rank": 41,
+    "name": "Raven Klein",
+    "pdga": "138272",
+    "points": "9.3",
+    "move": -1
+   },
+   {
+    "rank": 42,
+    "name": "Kylie Kohut",
+    "pdga": "195549",
+    "points": "8.6",
+    "move": 0
+   },
+   {
+    "rank": 43,
+    "name": "Kaidi Allsalu",
+    "pdga": "84279",
+    "points": "8.6",
+    "move": -2
+   },
+   {
+    "rank": 44,
+    "name": "Keiti Tätte",
+    "pdga": "94085",
+    "points": "7.5",
+    "move": 0
+   },
+   {
+    "rank": 45,
+    "name": "Kelley Foster",
+    "pdga": "152191",
+    "points": "7.5",
+    "move": 0
+   },
+   {
+    "rank": 46,
+    "name": "Chandler Reigh",
+    "pdga": "277832",
+    "points": "7.5",
+    "move": 0
+   },
+   {
+    "rank": 47,
+    "name": "Chantel Budinsky",
+    "pdga": "130342",
+    "points": "6.9",
+    "move": 0
+   },
+   {
+    "rank": 48,
+    "name": "Olivia Kindstedt",
+    "pdga": "115503",
+    "points": "6.8",
+    "move": 0
+   },
+   {
+    "rank": 49,
+    "name": "Amanda Lennartsson",
+    "pdga": "155026",
+    "points": "6.8",
+    "move": -1
+   },
+   {
+    "rank": 50,
+    "name": "Rachel Turton",
+    "pdga": "144658",
+    "points": "5.8",
+    "move": 0
+   },
+   {
+    "rank": 51,
+    "name": "Ali Smith",
+    "pdga": "147050",
+    "points": "5.8",
+    "move": 0
+   },
+   {
+    "rank": 52,
+    "name": "Sarah Hokom",
+    "pdga": "34563",
+    "points": "5.6",
+    "move": -3
+   },
+   {
+    "rank": 53,
+    "name": "Elizabete Pēkšena",
+    "pdga": "202571",
+    "points": "5.3",
+    "move": 0
+   },
+   {
+    "rank": 54,
+    "name": "Jennifer Smiley",
+    "pdga": "184736",
+    "points": "4.5",
+    "move": 0
+   },
+   {
+    "rank": 55,
+    "name": "Alexis Kerman",
+    "pdga": "142354",
+    "points": "4.5",
+    "move": 0
+   },
+   {
+    "rank": 56,
+    "name": "Therese Cuevas",
+    "pdga": "162896",
+    "points": "4.4",
+    "move": 0
+   },
+   {
+    "rank": 57,
+    "name": "Violet Main",
+    "pdga": "104314",
+    "points": "4.2",
+    "move": 0
+   },
+   {
+    "rank": 58,
+    "name": "Sai Ananda",
+    "pdga": "58303",
+    "points": "3.9",
+    "move": 0
+   },
+   {
+    "rank": 59,
+    "name": "Peyton Kohut",
+    "pdga": "195550",
+    "points": "3.8",
+    "move": 0
+   },
+   {
+    "rank": 60,
+    "name": "Deann Carey",
+    "pdga": "66842",
+    "points": "3.6",
+    "move": -2
+   },
+   {
+    "rank": 61,
+    "name": "Hailey Huber",
+    "pdga": "150057",
+    "points": "3.1",
+    "move": 0
+   },
+   {
+    "rank": 62,
+    "name": "Holly Finley",
+    "pdga": "51277",
+    "points": "3.0",
+    "move": 0
+   },
+   {
+    "rank": 63,
+    "name": "Jenni Karppinen",
+    "pdga": "110168",
+    "points": "2.7",
+    "move": 0
+   },
+   {
+    "rank": 64,
+    "name": "Lexi Marx",
+    "pdga": "193215",
+    "points": "2.6",
+    "move": 0
+   },
+   {
+    "rank": 65,
+    "name": "Joleigh Miller",
+    "pdga": "178707",
+    "points": "2.6",
+    "move": 0
+   },
+   {
+    "rank": 66,
+    "name": "Erika Stinchcomb",
+    "pdga": "71262",
+    "points": "2.5",
+    "move": 0
+   },
+   {
+    "rank": 67,
+    "name": "Sheliemae Lai",
+    "pdga": "215439",
+    "points": "2.5",
+    "move": -1
+   },
+   {
+    "rank": 68,
+    "name": "Nina Bennett",
+    "pdga": "140947",
+    "points": "2.4",
+    "move": 0
+   },
+   {
+    "rank": 69,
+    "name": "Jordan Lynds",
+    "pdga": "176243",
+    "points": "2.3",
+    "move": 0
+   },
+   {
+    "rank": 70,
+    "name": "Lykke Lorentzen",
+    "pdga": "99441",
+    "points": "2.2",
+    "move": 0
+   },
+   {
+    "rank": 71,
+    "name": "Leah Tsinajinnie",
+    "pdga": "139109",
+    "points": "2.0",
+    "move": 0
+   },
+   {
+    "rank": 72,
+    "name": "Hannah Lengel",
+    "pdga": "131583",
+    "points": "2.0",
+    "move": 0
+   },
+   {
+    "rank": 73,
+    "name": "Ann Deputy",
+    "pdga": "238187",
+    "points": "1.9",
+    "move": 0
+   },
+   {
+    "rank": 74,
+    "name": "Trinity Bryant",
+    "pdga": "168863",
+    "points": "1.9",
+    "move": -1
+   },
+   {
+    "rank": 75,
+    "name": "Shelby Cowen",
+    "pdga": "124064",
+    "points": "1.8",
+    "move": 0
+   },
+   {
+    "rank": 76,
+    "name": "Natalie Ryan",
+    "pdga": "114560",
+    "points": "1.8",
+    "move": -2
+   },
+   {
+    "rank": 77,
+    "name": "Netta Leppäaho",
+    "pdga": "245306",
+    "points": "1.7",
+    "move": -1
+   },
+   {
+    "rank": 78,
+    "name": "Lauren Butler",
+    "pdga": "65489",
+    "points": "1.6",
+    "move": -1
+   },
+   {
+    "rank": 79,
+    "name": "Josefine Johansson",
+    "pdga": "185057",
+    "points": "1.6",
+    "move": -1
+   },
+   {
+    "rank": 80,
+    "name": "Morgan Lynds",
+    "pdga": "176242",
+    "points": "1.5",
+    "move": -1
+   },
+   {
+    "rank": 81,
+    "name": "Tailey Rowley",
+    "pdga": "231650",
+    "points": "1.4",
+    "move": 0
+   },
+   {
+    "rank": 82,
+    "name": "Emily Yale",
+    "pdga": "144791",
+    "points": "1.4",
+    "move": 0
+   },
+   {
+    "rank": 83,
+    "name": "María Eldey Kristínardóttir",
+    "pdga": "140660",
+    "points": "1.3",
+    "move": 0
+   },
+   {
+    "rank": 84,
+    "name": "Mina Alme",
+    "pdga": "311218",
+    "points": "1.2",
+    "move": 0
+   },
+   {
+    "rank": 85,
+    "name": "Maria Oliva",
+    "pdga": "63257",
+    "points": "1.2",
+    "move": -1
+   },
+   {
+    "rank": 86,
+    "name": "Sofie Björlycke",
+    "pdga": "35321",
+    "points": "1.1",
+    "move": -1
+   },
+   {
+    "rank": 87,
+    "name": "Marie Kielas",
+    "pdga": "173601",
+    "points": "1.1",
+    "move": -1
+   },
+   {
+    "rank": 88,
+    "name": "Kristi Unt",
+    "pdga": "116694",
+    "points": "1.0",
+    "move": -1
+   },
+   {
+    "rank": 89,
+    "name": "Elva-Kate Preston",
+    "pdga": "184609",
+    "points": "1.0",
+    "move": 0
+   },
+   {
+    "rank": 90,
+    "name": "Cynthia Ricciotti",
+    "pdga": "75029",
+    "points": "1.0",
+    "move": -2
+   },
+   {
+    "rank": 91,
+    "name": "Alecia Hinkson",
+    "pdga": "164788",
+    "points": "0.9",
+    "move": -1
+   },
+   {
+    "rank": 92,
+    "name": "Aria Castruita",
+    "pdga": "105126",
+    "points": "0.9",
+    "move": 0
+   },
+   {
+    "rank": 93,
+    "name": "Karissa Dedmon",
+    "pdga": "176481",
+    "points": "0.9",
+    "move": 0
+   },
+   {
+    "rank": 94,
+    "name": "Hannah Manis",
+    "pdga": "130822",
+    "points": "0.8",
+    "move": -3
+   },
+   {
+    "rank": 95,
+    "name": "Katka Boďová",
+    "pdga": "61990",
+    "points": "0.8",
+    "move": -1
+   },
+   {
+    "rank": 96,
+    "name": "Ariel Walker",
+    "pdga": "154098",
+    "points": "0.7",
+    "move": -1
+   },
+   {
+    "rank": 97,
+    "name": "Saga Dahlstedt",
+    "pdga": "308525",
+    "points": "0.7",
+    "move": 0
+   },
+   {
+    "rank": 98,
+    "name": "Stacie Rawnsley",
+    "pdga": "122208",
+    "points": "0.7",
+    "move": -2
+   },
+   {
+    "rank": 99,
+    "name": "Katie Tews",
+    "pdga": "217892",
+    "points": "0.6",
+    "move": -1
+   },
+   {
+    "rank": 100,
+    "name": "Tiger Borth",
+    "pdga": "78232",
+    "points": "0.6",
+    "move": 0
+   }
+  ]
+ },
+ "videos": [
+  {
+   "id": "zwMpKBahN00",
+   "title": "Big Shots, Big Putts & Big Wins | Silva Saarinen's Historic 2026 Season",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-12T21:00:20+00:00",
+   "thumb": "https://i.ytimg.com/vi/zwMpKBahN00/hqdefault.jpg"
+  },
+  {
+   "id": "kmJdHbQ_tQc",
+   "title": "They let Gannon & AB loose in a BASEBALL Stadium?! | Jomez Disc Golf",
+   "channel": "JomezPro",
+   "published": "2026-12-12T15:00:01+00:00",
+   "thumb": "https://i.ytimg.com/vi/kmJdHbQ_tQc/hqdefault.jpg"
+  },
+  {
+   "id": "_KHAOHCZBF4",
+   "title": "Best Animal & Wildlife Moments Caught on Camera (2026)",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-10T19:00:08+00:00",
+   "thumb": "https://i.ytimg.com/vi/_KHAOHCZBF4/hqdefault.jpg"
+  },
+  {
+   "id": "knMrafZNEM4",
+   "title": "The BEST Disc Golf Aces of 2026 presented by Radius",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-08T22:00:36+00:00",
+   "thumb": "https://i.ytimg.com/vi/knMrafZNEM4/hqdefault.jpg"
+  },
+  {
+   "id": "_czEgltmjpo",
+   "title": "From Hollywood to Northwood: The STUNNING Photography of Kevin Huver | All Birdies No Bogeys Podcast",
+   "channel": "JomezPro",
+   "published": "2026-12-08T13:30:17+00:00",
+   "thumb": "https://i.ytimg.com/vi/_czEgltmjpo/hqdefault.jpg"
+  },
+  {
+   "id": "JL0RDSvXkzA",
+   "title": "FPO Final Round ReWatch | 2026 Queen City Classic",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-05T17:00:06+00:00",
+   "thumb": "https://i.ytimg.com/vi/JL0RDSvXkzA/hqdefault.jpg"
+  },
+  {
+   "id": "z5hgY3a5heg",
+   "title": "Simon Lizotte Highlights | 2026 Season",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-02T21:00:20+00:00",
+   "thumb": "https://i.ytimg.com/vi/z5hgY3a5heg/hqdefault.jpg"
+  },
+  {
+   "id": "iwzKWvdDeV8",
+   "title": "The 2026 DGPT End of Season Awards Show | All Birdies No Bogeys Podcast",
+   "channel": "JomezPro",
+   "published": "2026-12-01T17:00:10+00:00",
+   "thumb": "https://i.ytimg.com/vi/iwzKWvdDeV8/hqdefault.jpg"
+  },
+  {
+   "id": "FM4dndFR7vo",
+   "title": "The BEST Disc Golf Putts of 2026",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-11-29T17:00:14+00:00",
+   "thumb": "https://i.ytimg.com/vi/FM4dndFR7vo/hqdefault.jpg"
+  },
+  {
+   "id": "-31MyRcTc5o",
+   "title": "Pro Disc Golfers Unleash HUGE Drives at the 2026 US Distance Championship!",
+   "channel": "JomezPro",
+   "published": "2026-11-27T15:00:07+00:00",
+   "thumb": "https://i.ytimg.com/vi/-31MyRcTc5o/hqdefault.jpg"
+  },
+  {
+   "id": "8xVfDsYBPyE",
+   "title": "The BEST Disc Golf Distance Drives of 2026",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-11-26T19:00:40+00:00",
+   "thumb": "https://i.ytimg.com/vi/8xVfDsYBPyE/hqdefault.jpg"
+  },
+  {
+   "id": "FoPM-HcpGCQ",
+   "title": "We mixed Disc Golf with FOOTBALL?! | SHOWMEZ S4E6 | Jomez Disc Golf",
+   "channel": "JomezPro",
+   "published": "2026-11-21T15:00:02+00:00",
+   "thumb": "https://i.ytimg.com/vi/FoPM-HcpGCQ/hqdefault.jpg"
+  }
+ ],
+ "news": [
+  {
+   "title": "Cash Line: The State of Retail Disc Golf",
+   "link": "https://discgolf.ultiworld.com/2026/12/10/cash-line-the-state-of-retail-disc-golf/",
+   "date": "2026-12-10T18:24:29.000Z",
+   "summary": "How are disc golf retailers doing with the COVID boom fully faded away?"
+  },
+  {
+   "title": "2026 Fandom Survey: Who are our Favorite Players?",
+   "link": "https://discgolf.ultiworld.com/2026/12/10/2026-fandom-survey-who-are-our-favorite-players/",
+   "date": "2026-12-10T14:44:16.000Z",
+   "summary": "Does this year's survey mark the end of a fan-favorites reign?"
+  },
+  {
+   "title": "The Upshot: 2026 Storylines Bracket",
+   "link": "https://discgolf.ultiworld.com/2026/12/08/the-upshot-2026-storylines-bracket/",
+   "date": "2026-12-08T20:58:30.000Z",
+   "summary": "Business developments vs. on course achievements"
+  },
+  {
+   "title": "The Upshot: Fandom Scores, Eagle McMahon",
+   "link": "https://discgolf.ultiworld.com/2026/12/03/the-upshot-fandom-scores-eagle-mcmahon/",
+   "date": "2026-12-03T21:18:05.000Z",
+   "summary": "Who are the most (and least) popular players?"
+  },
+  {
+   "title": "2027 Pro Disc Golf Sponsorship Changes Megathread",
+   "link": "https://discgolf.ultiworld.com/2026/12/02/2027-pro-disc-golf-sponsorship-changes-megathread/",
+   "date": "2026-12-02T19:57:48.000Z",
+   "summary": "Where are the free agents headed?"
+  },
+  {
+   "title": "WFDF Eyeing Austria for 2028 World Team Disc Golf Championships",
+   "link": "https://discgolf.ultiworld.com/2026/12/02/wfdf-eyeing-austria-for-2028-world-team-disc-golf-championships/",
+   "date": "2026-12-02T19:27:03.000Z",
+   "summary": "Qualifying points for the 2029 World Games will be at stake."
+  },
+  {
+   "title": "2026 Fandom Survey: Which Pros Do We Root For (and Against)?",
+   "link": "https://discgolf.ultiworld.com/2026/12/02/2026-fandom-survey-which-pros-do-we-root-for-and-against/",
+   "date": "2026-12-02T17:00:29.000Z",
+   "summary": "Evaluating pro player popularity in disc golf."
+  },
+  {
+   "title": "2026 Fandom Survey: The Survey Itself & Who Took It",
+   "link": "https://discgolf.ultiworld.com/2026/12/02/2026-fandom-survey-the-survey-itself-who-took-it/",
+   "date": "2026-12-02T16:08:20.000Z",
+   "summary": "The demographics of survey respondents."
+  },
+  {
+   "title": "Here Are The 2026 Disc Golf Pro Tour End-of-Season Awards",
+   "link": "https://discgolf.ultiworld.com/2026/12/01/here-are-the-2026-disc-golf-pro-tour-end-of-season-awards/",
+   "date": "2026-12-01T21:44:18.000Z",
+   "summary": "Recognizing the standouts of the 2026 season!"
+  },
+  {
+   "title": "The Upshot: Simon Lizotte Interview",
+   "link": "https://discgolf.ultiworld.com/2026/12/01/simon-lizotte-interview/",
+   "date": "2026-12-01T18:21:32.000Z",
+   "summary": "What's the most fun aspect of disc golf?"
+  }
+ ]
+}
