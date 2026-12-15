@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T10:58:26.443Z",
+ "updated": "2026-12-15T13:57:37.079Z",
  "fresh": {
-  "rankings": "2026-12-15T10:58:26.443Z",
+  "rankings": "2026-12-15T13:57:37.079Z",
   "news": "2026-12-14T22:27:31.512Z",
-  "videos": "2026-12-15T10:58:26.443Z"
+  "videos": "2026-12-15T13:57:37.079Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1413,6 +1413,13 @@
   ]
  },
  "videos": [
+  {
+   "id": "T1-2Vvaif3g",
+   "title": "Kevin Jones Joins from Mexico! | All Birdies No Bogeys Podcast",
+   "channel": "JomezPro",
+   "published": "2026-12-15T13:30:23+00:00",
+   "thumb": "https://i.ytimg.com/vi/T1-2Vvaif3g/hqdefault.jpg"
+  },
   {
    "id": "zwMpKBahN00",
    "title": "Big Shots, Big Putts & Big Wins | Silva Saarinen's Historic 2026 Season",
