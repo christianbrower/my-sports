@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T19:43:58.986Z",
+ "updated": "2026-12-15T22:33:55.592Z",
  "fresh": {
-  "rankings": "2026-12-15T19:43:58.986Z",
-  "news": "2026-12-14T22:27:31.512Z",
-  "videos": "2026-12-15T19:43:58.986Z"
+  "rankings": "2026-12-15T22:33:55.592Z",
+  "news": "2026-12-15T22:33:55.592Z",
+  "videos": "2026-12-15T22:33:55.592Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1414,6 +1414,13 @@
  },
  "videos": [
   {
+   "id": "7yMajzmoTTY",
+   "title": "INSANE Disc Golf Approach Shots from the 2026 Season",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-15T21:00:02+00:00",
+   "thumb": "https://i.ytimg.com/vi/7yMajzmoTTY/hqdefault.jpg"
+  },
+  {
    "id": "T1-2Vvaif3g",
    "title": "Kevin Jones Joins from Mexico! | All Birdies No Bogeys Podcast",
    "channel": "JomezPro",
@@ -1489,13 +1496,6 @@
    "channel": "JomezPro",
    "published": "2026-11-27T15:00:07+00:00",
    "thumb": "https://i.ytimg.com/vi/-31MyRcTc5o/hqdefault.jpg"
-  },
-  {
-   "id": "8xVfDsYBPyE",
-   "title": "The BEST Disc Golf Distance Drives of 2026",
-   "channel": "Disc Golf Pro Tour",
-   "published": "2026-11-26T19:00:40+00:00",
-   "thumb": "https://i.ytimg.com/vi/8xVfDsYBPyE/hqdefault.jpg"
   },
   {
    "id": "FoPM-HcpGCQ",
