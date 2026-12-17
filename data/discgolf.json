@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T19:28:46.874Z",
+ "updated": "2026-12-17T01:47:45.606Z",
  "fresh": {
-  "rankings": "2026-12-16T19:28:46.874Z",
-  "news": "2026-12-16T19:28:46.874Z",
-  "videos": "2026-12-16T19:28:46.874Z"
+  "rankings": "2026-12-17T01:47:45.606Z",
+  "news": "2026-12-17T01:47:45.606Z",
+  "videos": "2026-12-17T01:47:45.606Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1507,6 +1507,12 @@
  ],
  "news": [
   {
+   "title": "The Upshot: Hooligan Acquires Lone Star, Sponsorship Updates",
+   "link": "https://discgolf.ultiworld.com/2026/12/16/the-upshot-hooligan-acquires-lone-star-sponsorship-updates/",
+   "date": "2026-12-16T20:09:30.000Z",
+   "summary": "Hooligan's lofty ambitions take a step forward"
+  },
+  {
    "title": "Cash Line: The State of Retail Disc Golf",
    "link": "https://discgolf.ultiworld.com/2026/12/10/cash-line-the-state-of-retail-disc-golf/",
    "date": "2026-12-10T18:24:29.000Z",
@@ -1559,12 +1565,6 @@
    "link": "https://discgolf.ultiworld.com/2026/12/01/here-are-the-2026-disc-golf-pro-tour-end-of-season-awards/",
    "date": "2026-12-01T21:44:18.000Z",
    "summary": "Recognizing the standouts of the 2026 season!"
-  },
-  {
-   "title": "The Upshot: Simon Lizotte Interview",
-   "link": "https://discgolf.ultiworld.com/2026/12/01/simon-lizotte-interview/",
-   "date": "2026-12-01T18:21:32.000Z",
-   "summary": "What's the most fun aspect of disc golf?"
   }
  ]
 }
