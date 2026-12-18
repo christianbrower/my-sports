@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T22:08:31.995Z",
+ "updated": "2026-12-18T05:27:58.926Z",
  "fresh": {
-  "rankings": "2026-12-17T22:08:31.995Z",
-  "news": "2026-12-17T22:08:31.995Z",
-  "videos": "2026-12-17T22:08:31.995Z"
+  "rankings": "2026-12-18T05:27:58.926Z",
+  "news": "2026-12-18T05:27:58.926Z",
+  "videos": "2026-12-18T05:27:58.926Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1414,6 +1414,13 @@
  },
  "videos": [
   {
+   "id": "-cukL1cOMPA",
+   "title": "Niklas Anttila became a MAJOR Champion in 2026",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-17T22:00:07+00:00",
+   "thumb": "https://i.ytimg.com/vi/-cukL1cOMPA/hqdefault.jpg"
+  },
+  {
    "id": "7yMajzmoTTY",
    "title": "INSANE Disc Golf Approach Shots from the 2026 Season",
    "channel": "Disc Golf Pro Tour",
@@ -1484,13 +1491,6 @@
    "thumb": "https://i.ytimg.com/vi/iwzKWvdDeV8/hqdefault.jpg"
   },
   {
-   "id": "FM4dndFR7vo",
-   "title": "The BEST Disc Golf Putts of 2026",
-   "channel": "Disc Golf Pro Tour",
-   "published": "2026-11-29T17:00:14+00:00",
-   "thumb": "https://i.ytimg.com/vi/FM4dndFR7vo/hqdefault.jpg"
-  },
-  {
    "id": "-31MyRcTc5o",
    "title": "Pro Disc Golfers Unleash HUGE Drives at the 2026 US Distance Championship!",
    "channel": "JomezPro",
@@ -1506,6 +1506,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Hooligan Discs Acquires Lone Star Disc in Manufacturing Shakeup",
+   "link": "https://discgolf.ultiworld.com/2026/12/17/hooligan-discs-acquires-lone-star-disc-in-manufacturing-shakeup/",
+   "date": "2026-12-17T22:02:04.000Z",
+   "summary": "A Texas takeover."
+  },
   {
    "title": "The Upshot: Hooligan Acquires Lone Star, Sponsorship Updates",
    "link": "https://discgolf.ultiworld.com/2026/12/16/the-upshot-hooligan-acquires-lone-star-sponsorship-updates/",
@@ -1559,12 +1565,6 @@
    "link": "https://discgolf.ultiworld.com/2026/12/02/2026-fandom-survey-the-survey-itself-who-took-it/",
    "date": "2026-12-02T16:08:20.000Z",
    "summary": "The demographics of survey respondents."
-  },
-  {
-   "title": "Here Are The 2026 Disc Golf Pro Tour End-of-Season Awards",
-   "link": "https://discgolf.ultiworld.com/2026/12/01/here-are-the-2026-disc-golf-pro-tour-end-of-season-awards/",
-   "date": "2026-12-01T21:44:18.000Z",
-   "summary": "Recognizing the standouts of the 2026 season!"
   }
  ]
 }
