@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T09:17:22.619Z",
+ "updated": "2026-12-19T17:08:47.238Z",
  "fresh": {
-  "rankings": "2026-12-19T09:17:22.619Z",
+  "rankings": "2026-12-19T17:08:47.238Z",
   "news": "2026-12-19T00:32:57.517Z",
-  "videos": "2026-12-19T09:17:22.619Z"
+  "videos": "2026-12-19T17:08:47.238Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1414,6 +1414,13 @@
  },
  "videos": [
   {
+   "id": "jyvniRE8EfY",
+   "title": "Banana Ball Stars TEAM UP With Disc Golf Pros! | Back 9",
+   "channel": "JomezPro",
+   "published": "2026-12-19T15:00:38+00:00",
+   "thumb": "https://i.ytimg.com/vi/jyvniRE8EfY/hqdefault.jpg"
+  },
+  {
    "id": "5ukhv67Y35c",
    "title": "We Paired BANANA BALL Players With Disc Golf Pros! | Front 9",
    "channel": "JomezPro",
@@ -1503,13 +1510,6 @@
    "channel": "JomezPro",
    "published": "2026-11-27T15:00:07+00:00",
    "thumb": "https://i.ytimg.com/vi/-31MyRcTc5o/hqdefault.jpg"
-  },
-  {
-   "id": "FoPM-HcpGCQ",
-   "title": "We mixed Disc Golf with FOOTBALL?! | SHOWMEZ S4E6 | Jomez Disc Golf",
-   "channel": "JomezPro",
-   "published": "2026-11-21T15:00:02+00:00",
-   "thumb": "https://i.ytimg.com/vi/FoPM-HcpGCQ/hqdefault.jpg"
   }
  ],
  "news": [
