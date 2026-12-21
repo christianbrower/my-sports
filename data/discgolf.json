@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T10:40:42.196Z",
+ "updated": "2026-12-21T21:06:12.364Z",
  "fresh": {
-  "rankings": "2026-12-21T10:40:42.196Z",
-  "news": "2026-12-19T00:32:57.517Z",
-  "videos": "2026-12-21T10:40:42.196Z"
+  "rankings": "2026-12-21T21:06:12.364Z",
+  "news": "2026-12-21T21:06:12.364Z",
+  "videos": "2026-12-21T21:06:12.364Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1414,6 +1414,13 @@
  },
  "videos": [
   {
+   "id": "iu79FvjGa0Q",
+   "title": "Norway's Highest-Rated Lefty | Anniken Steen Highlights",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-21T21:00:15+00:00",
+   "thumb": "https://i.ytimg.com/vi/iu79FvjGa0Q/hqdefault.jpg"
+  },
+  {
    "id": "Enn-c2lWrfo",
    "title": "MPO Final Round ReWatch | 2026 DGPT Doubles Championship",
    "channel": "Disc Golf Pro Tour",
@@ -1514,6 +1521,12 @@
  ],
  "news": [
   {
+   "title": "The Upshot: Gaffes Bracket LIVE!",
+   "link": "https://discgolf.ultiworld.com/2026/12/21/the-upshot-gaffes-bracket-live/",
+   "date": "2026-12-21T17:21:07.000Z",
+   "summary": "Who had the gaffe of the year?"
+  },
+  {
    "title": "Eveliina Salonen Won’t Return to Innova Sponsorship in 2027",
    "link": "https://discgolf.ultiworld.com/2026/12/18/eveliina-salonen-wont-return-to-innova-sponsorship-in-2027/",
    "date": "2026-12-18T17:58:56.000Z",
@@ -1566,12 +1579,6 @@
    "link": "https://discgolf.ultiworld.com/2026/12/02/2027-pro-disc-golf-sponsorship-changes-megathread/",
    "date": "2026-12-02T19:57:48.000Z",
    "summary": "Where are the free agents headed?"
-  },
-  {
-   "title": "WFDF Eyeing Austria for 2028 World Team Disc Golf Championships",
-   "link": "https://discgolf.ultiworld.com/2026/12/02/wfdf-eyeing-austria-for-2028-world-team-disc-golf-championships/",
-   "date": "2026-12-02T19:27:03.000Z",
-   "summary": "Qualifying points for the 2029 World Games will be at stake."
   }
  ]
 }
