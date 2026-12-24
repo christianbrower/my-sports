@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T10:27:35.606Z",
+ "updated": "2026-12-24T18:47:12.112Z",
  "fresh": {
-  "rankings": "2026-12-24T10:27:35.606Z",
+  "rankings": "2026-12-24T18:47:12.112Z",
   "news": "2026-12-23T19:01:50.131Z",
-  "videos": "2026-12-24T10:27:35.606Z"
+  "videos": "2026-12-24T18:47:12.112Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1413,6 +1413,13 @@
   ]
  },
  "videos": [
+  {
+   "id": "7y4fO7XbMI8",
+   "title": "The BEST Disc Golf Rollers of 2026",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-24T17:00:20+00:00",
+   "thumb": "https://i.ytimg.com/vi/7y4fO7XbMI8/hqdefault.jpg"
+  },
   {
    "id": "re_Ea4ayOYg",
    "title": "MPO Final Round ReWatch | 2026 PDGA Pro World Championships",
