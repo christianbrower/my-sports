@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T19:01:50.131Z",
+ "updated": "2026-12-24T01:29:49.014Z",
  "fresh": {
-  "rankings": "2026-12-23T19:01:50.131Z",
+  "rankings": "2026-12-24T01:29:49.014Z",
   "news": "2026-12-23T19:01:50.131Z",
-  "videos": "2026-12-23T19:01:50.131Z"
+  "videos": "2026-12-24T01:29:49.014Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1414,6 +1414,13 @@
  },
  "videos": [
   {
+   "id": "re_Ea4ayOYg",
+   "title": "MPO Final Round ReWatch | 2026 PDGA Pro World Championships",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-23T22:27:58+00:00",
+   "thumb": "https://i.ytimg.com/vi/re_Ea4ayOYg/hqdefault.jpg"
+  },
+  {
    "id": "N_fV_7kgYK0",
    "title": "100th Episode Christmas Bonanza! | All Birdies No Bogeys Podcast",
    "channel": "JomezPro",
@@ -1489,13 +1496,6 @@
    "channel": "Disc Golf Pro Tour",
    "published": "2026-12-10T19:00:08+00:00",
    "thumb": "https://i.ytimg.com/vi/_KHAOHCZBF4/hqdefault.jpg"
-  },
-  {
-   "id": "knMrafZNEM4",
-   "title": "The BEST Disc Golf Aces of 2026 presented by Radius",
-   "channel": "Disc Golf Pro Tour",
-   "published": "2026-12-08T22:00:36+00:00",
-   "thumb": "https://i.ytimg.com/vi/knMrafZNEM4/hqdefault.jpg"
   },
   {
    "id": "_czEgltmjpo",
