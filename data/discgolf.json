@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T19:50:34.963Z",
+ "updated": "2026-12-28T01:11:08.389Z",
  "fresh": {
-  "rankings": "2026-12-27T19:50:34.963Z",
-  "news": "2026-12-27T19:50:34.963Z",
-  "videos": "2026-12-27T19:50:34.963Z"
+  "rankings": "2026-12-28T01:11:08.389Z",
+  "news": "2026-12-28T01:11:08.389Z",
+  "videos": "2026-12-28T01:11:08.389Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1414,6 +1414,13 @@
  },
  "videos": [
   {
+   "id": "3g8aYfbrxxE",
+   "title": "The Most Fascinating DGN Player Debut We've EVER Seen",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-27T21:00:14+00:00",
+   "thumb": "https://i.ytimg.com/vi/3g8aYfbrxxE/hqdefault.jpg"
+  },
+  {
    "id": "SP8fFHdtDM4",
    "title": "Putting Game RETURNS At Our First MLB STADIUM! | Buhr, Lizotte, Wysocki, Robinson |",
    "channel": "JomezPro",
@@ -1503,13 +1510,6 @@
    "channel": "JomezPro",
    "published": "2026-12-12T15:00:01+00:00",
    "thumb": "https://i.ytimg.com/vi/kmJdHbQ_tQc/hqdefault.jpg"
-  },
-  {
-   "id": "_KHAOHCZBF4",
-   "title": "Best Animal & Wildlife Moments Caught on Camera (2026)",
-   "channel": "Disc Golf Pro Tour",
-   "published": "2026-12-10T19:00:08+00:00",
-   "thumb": "https://i.ytimg.com/vi/_KHAOHCZBF4/hqdefault.jpg"
   },
   {
    "id": "_czEgltmjpo",
