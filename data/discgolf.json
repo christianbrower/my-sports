@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T17:14:58.730Z",
+ "updated": "2026-12-31T23:39:05.856Z",
  "fresh": {
-  "rankings": "2026-12-31T17:14:58.730Z",
-  "news": "2026-12-31T17:14:58.730Z",
-  "videos": "2026-12-31T17:14:58.730Z"
+  "rankings": "2026-12-31T23:39:05.856Z",
+  "news": "2026-12-31T23:39:05.856Z",
+  "videos": "2026-12-31T23:39:05.856Z"
  },
  "rankings": {
   "date": "October 14, 2026",
@@ -1414,6 +1414,13 @@
  },
  "videos": [
   {
+   "id": "jW479DTLghw",
+   "title": "Some of the BEST Disc Golf Recovery Shots from the 2026 Season",
+   "channel": "Disc Golf Pro Tour",
+   "published": "2026-12-31T19:00:17+00:00",
+   "thumb": "https://i.ytimg.com/vi/jW479DTLghw/hqdefault.jpg"
+  },
+  {
    "id": "GGD2aHVBg2M",
    "title": "#1 Ranked Disc Golfer in the WORLD | Gannon Buhr Highlights",
    "channel": "Disc Golf Pro Tour",
@@ -1517,13 +1524,6 @@
    "channel": "JomezPro",
    "published": "2026-12-08T13:30:17+00:00",
    "thumb": "https://i.ytimg.com/vi/_czEgltmjpo/hqdefault.jpg"
-  },
-  {
-   "id": "iwzKWvdDeV8",
-   "title": "The 2026 DGPT End of Season Awards Show | All Birdies No Bogeys Podcast",
-   "channel": "JomezPro",
-   "published": "2026-12-01T17:00:10+00:00",
-   "thumb": "https://i.ytimg.com/vi/iwzKWvdDeV8/hqdefault.jpg"
   }
  ],
  "news": [
